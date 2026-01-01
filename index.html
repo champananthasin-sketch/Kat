@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You 🐷</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars"></div>
+    <audio id="music" src="song.mp3" loop hidden></audio>
+    <canvas id="canvas"></canvas>
+    <div id="floating-container"></div>
+
+    <div id="countdown-overlay">
+        <div id="rocket"></div>
+        <div id="flash-screen"></div>
+        <h1 id="midnight-text">00:00</h1>
+    </div>
+
+    <div id="scene-gift" class="scene active">
+        <div class="gift-wrapper-anim" id="giftBoxAnim">
+            <img src="dog.png" class="dog-character" alt="dog">
+            <div class="cute-gift-anim">
+                <div class="lid-anim"><div class="bow"></div></div>
+                <div class="box-body"><div class="ribbon-vertical"></div></div>
+            </div>
+            <img src="pig.png" class="pig-character" alt="pig">
+        </div>
+        <p class="hint-text">แตะที่กล่องเพื่อเปิด 🎁</p>
+    </div>
+
+    <div id="scene-game" class="scene">
+        <h2>ต่อจิ๊กซอว์ให้ครบนะ! 🧩</h2>
+        <div id="puzzle-board"></div>
+        <p class="game-hint">(แตะที่รูป 2 ช่องเพื่อสลับที่กัน)</p>
+    </div>
+
+    <div id="scene-quiz" class="scene">
+        <h2>ตอบให้ถูกก่อนไปต่อนะ! 🧐</h2>
+        <div class="quiz-box">
+            <p class="quiz-question">"ฉันชอบคำพูดไหนน้าาาาา"</p> 
+            <div class="quiz-options">
+                <button class="quiz-btn" id="ans-1">เค้ารักอ้วนนน</button>
+                <button class="quiz-btn" id="ans-2">เหมือนผีเสื้อบินในท้องอะ</button>
+                <button class="quiz-btn" id="ans-3">มีคนไปเห็นแม่เนื้อเย็นแถว อบต.</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="scene-love-check" class="scene">
+        <h2 style="margin-bottom: 30px;">เธอรักฉันมั้ยอ้วน? 🥺</h2>
+        <div class="love-btn-container">
+            <button id="btn-love" class="love-btn yes">รักมากกก ❤️</button>
+            <button id="btn-no-love" class="love-btn no">ไม่รัก 😝</button>
+        </div>
+    </div>
+
+    <div id="scene-success" class="scene">
+        <h1 class="blink-text">เก่งมากไอ่อ้วน! 🐷❤️</h1>
+    </div>
+
+    <div id="scene-final" class="scene">
+        <h1 class="hny-text">Happy New Year น้าไอ่อ้วน 🎉</h1>
+        <div class="greeting-box">
+            <p id="typewriter-text" class="typing-cursor"></p>
+        </div>
+        <div class="cycle-photo-container">
+            <img id="cycling-photo" src="final1.jpg" alt="รูปของเรา">
+            <p class="photo-hint">(แตะที่รูปเพื่อดูรูปอื่นๆ 📸)</p>
+        </div>
+        <div class="final-deco">🎆💖🎆</div>
+        <button id="letter-btn" class="main-btn">อ่านจดหมาย 💌</button>
+    </div>
+
+    <div id="letter-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>ถึง...ไอ่อ้วนนน🐷</h2>
+            <p class="letter-body">
+                ฉันรักเธอน้าอ้วน 🐽<br>
+                ขอให้มีความสุขมากๆ<br>
+                อยู่เป็นกำลังใจให้กันแบบนี้ตลอดไปนะ<br>
+                <br>
+                รักที่สุดเลย ❤️
+            </p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
